@@ -1,0 +1,23 @@
+[
+    {
+        "sender": "customer@example.com",
+        "subject": "Mass email campaign help",
+        "original_draft": "Hello, thank you for contacting support. You can send newsletters to members who opted in.",
+        "approved": true,
+        "final_reply": "Hello, thank you for contacting support. You can send newsletters to members who opted in."
+    },
+    {
+        "sender": "customer@example.com",
+        "subject": "Mass email campaign help",
+        "original_draft": "Hello, thank you for contacting support. You can send newsletters to members who opted in.",
+        "approved": true,
+        "final_reply": "Hello, thank you for contacting support. You can send newsletters to members who opted in."
+    },
+    {
+        "sender": "customer@example.com",
+        "subject": "Mass email campaign help",
+        "original_draft": "Hello, thank you for contacting support. You can send newsletters to members who opted in.",
+        "approved": true,
+        "final_reply": "Hello, thank you for contacting support. You can send newsletters to members who opted in."
+    }
+]
