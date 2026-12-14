@@ -37,7 +37,7 @@ def home():
 def process_email(email: CustomerEmail):
     try:
         response = requests.get(
-            "http://127.0.0.1:8000/ask",
+            "https://ai-tech-consultant-knowledge-brain.onrender.com/ask",
             params={"q": email.body},
             timeout=10
         )
