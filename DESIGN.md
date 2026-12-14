@@ -140,4 +140,16 @@ The following improvements are planned:
 
 1. Expand article collection beyond the current 10 sample articles.
 2. Add resumable scraping and automatic sitemap synchronization.
-3. Implement semantic search and AI-generated answers
+3. Implement semantic search and AI-generated answers.
+4. Add image understanding for support articles.
+5. Implement learning from human-edited email replies.
+6. Add realistic project-hour estimation instead of fixed estimates.
+7. Improve follow-up meeting comparison to identify individual out-of-scope requirements.
+8. Add comprehensive evaluation cases and AI model comparisons.
+9. Explore advanced AI and multi-agent workflows.
+
+## 7. Conclusion
+
+The AI Tech Consultant prototype demonstrates how three independent modules can work together through REST APIs to support knowledge retrieval, customer email drafting, and project scope preparation.
+
+The current implementation focuses on basic functionality, modular design, data storage, error handling, and human approval. Further development is required to achieve the complete advanced AI workflows described in the project requirements.

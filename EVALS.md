@@ -55,5 +55,22 @@ The tests focused on API functionality, module communication, data storage, erro
 | Test Knowledge Brain unavailable | Clear failure message is returned | Passed |
 
 **Observations:**
-- The module successfully generates a basic project scope and proposal.
-- Follow-up requests can be identified and flagged
+- The module generates a basic project scope and proposal.
+- Follow-up requests can be identified and flagged as potentially out of scope.
+- Scope approval and rejection records are stored in `approvals.json`.
+- If the Knowledge Brain is unavailable, the module returns a clear warning and requests human review.
+
+## 5. Current Limitations and Pending Evaluations
+
+- Only 10 sample support articles are currently stored.
+- Full website crawling and automatic daily updates are not implemented.
+- Search uses basic keyword matching rather than an AI-powered retrieval system.
+- Email replies use a predefined template.
+- Automatic email sending and learning from human edits are not implemented.
+- Project hour estimates currently use a basic fixed rule.
+- The system has not completed 20 evaluation cases per task or model comparisons.
+- Advanced AI and multi-agent workflows remain future improvements.
+
+**Overall Evaluation:**
+
+All three modules have been manually tested for their basic functionality using FastAPI Swagger documentation. The prototype demonstrates API communication, basic knowledge retrieval, email draft generation, scope creation, data storage, and human review workflows. Further development and extensive evaluation are required for production readiness.
