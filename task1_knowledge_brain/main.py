@@ -65,7 +65,7 @@ def search_articles(question: str, articles: list):
 
         score = (title_score * 3) + content_score
 
-        if title_score > 0:
+        if title_score >= 2:
             results.append({
                 "title": article["title"],
                 "url": article["url"],
