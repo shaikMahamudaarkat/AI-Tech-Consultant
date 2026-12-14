@@ -23,5 +23,15 @@
         "project_name": "Company Website Development",
         "approved": true,
         "comments": "The project scope has been reviewed and approved."
+    },
+    {
+        "project_name": "Company Website Development",
+        "approved": false,
+        "comments": "Please review the additional payment gateway and login requirements."
+    },
+    {
+        "project_name": "Company Website Development",
+        "approved": false,
+        "comments": "Please review the additional payment gateway and login requirements."
     }
 ]
