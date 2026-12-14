@@ -10,7 +10,7 @@ APPROVALS_FILE = Path(__file__).parent / "approvals.json"
 def search_knowledge_brain(query: str):
     try:
         response = requests.get(
-            "http://127.0.0.1:8000/search",
+            "https://ai-tech-consultant-knowledge-brain.onrender.com/search",
             params={"q": query},
             timeout=10
         )
